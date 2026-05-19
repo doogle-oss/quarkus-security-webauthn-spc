@@ -1,0 +1,9 @@
+name: Quarkus Security Webauthn SPC
+#description: Provide support for Secure Payment Confirmation with Webauthn flow in Quarkus Security
+metadata:
+#  keywords:
+#    - security-webauthn-spc
+#  guide: https://docs.quarkiverse.io/quarkus-security-webauthn-spc/dev/ # To create and publish this guide, see https://github.com/quarkiverse/quarkiverse/wiki#documenting-your-extension
+#  categories:
+#    - "miscellaneous"
+#  status: "preview"
